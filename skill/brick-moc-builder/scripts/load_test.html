@@ -1,0 +1,11 @@
+<!doctype html><body style="margin:0"><script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script><script type="module">
+import * as T from 'three';import {LDrawLoader} from 'three/addons/loaders/LDrawLoader.js';import {LDrawConditionalLineMaterial} from 'three/addons/materials/LDrawConditionalLineMaterial.js';
+const w=1600,h=900,r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(w,h);document.body.append(r.domElement);
+const er=[];for(const k of ['error','warn']){const f=console[k];console[k]=(...a)=>{er.push(a.join(' '));f(...a)}}
+const L=new LDrawLoader();L.setConditionalLineMaterial(LDrawConditionalLineMaterial);L.setPartsLibraryPath('/ldraw/');
+try{await L.preloadMaterials('/ldraw/LDConfig.ldr');const g=await L.loadAsync('/model/'+new URLSearchParams(location.search).get('f'));g.rotation.x=Math.PI;g.updateMatrixWorld(true);
+const pos=[];g.traverse(o=>{const p=x=>x&&x.isGroup&&/Part/.test(x.userData.type||'');if(p(o)&&!p(o.parent)){const v=new T.Vector3().setFromMatrixPosition(o.matrixWorld);pos.push([(o.userData.fileName||o.name).toLowerCase().split(/[\\/]/).pop(),v.x,-v.y,-v.z])}});
+const b=new T.Box3().setFromObject(g),s=new T.Scene();s.background=new T.Color(0xf4f5f7);s.add(g,new T.HemisphereLight(0xffffff,0x999999,2.2));const m=b.getCenter(new T.Vector3()),z=b.getSize(new T.Vector3()).length();
+const d=new T.DirectionalLight(0xffffff,2);d.position.set(1,2,2.4);s.add(d);const c=new T.PerspectiveCamera(28,w/h,10,z*9);c.position.copy(m).add(new T.Vector3(1.25,.6,1.25).multiplyScalar(z));c.lookAt(m);r.render(s,c);
+window.out={steps:g.userData.numBuildingSteps,pos,er}}catch(e){window.out={fail:String(e&&(e.stack||e.message)||e),er}}
+</script>
