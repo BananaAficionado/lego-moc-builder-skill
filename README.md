@@ -2,9 +2,9 @@
 
 **Give Claude photos of a brick build or a real object. Get back a model you can order and build, with a parts list, prices, step-by-step instructions, renders and an assembly animation.**
 
-https://github.com/user-attachments/assets/c38be8dc-74df-484b-8bf8-2c99f49b6ff3
+https://github.com/user-attachments/assets/ea66f8a2-ea13-479a-a747-8bc4c1fda583
 
-*A 1,620-piece tram building itself, step by step. Video not showing? See the [GIF](images/assembly.gif) or the [MP4](images/assembly.mp4).*
+*The 1,688-piece display version building itself, step by step. Video not showing? See the [GIF](images/assembly.gif) or the [MP4](images/assembly.mp4).*
 
 The example is a Melbourne G Class tram, rebuilt from photos in two versions: one that runs on LEGO train track (1,620 pieces) and one for the shelf with a full interior (1,688 pieces). Every file is in [`example/`](example).
 
