@@ -48,10 +48,6 @@ Full books: [running version](example/instructions/Tram_Running_instructions.pdf
 
 ## Renders
 
-<!-- CITY_NIGHT: when images/city_night.jpg is added, replace this comment with
-![The tram in a LEGO city at night](images/city_night.jpg)
--->
-
 | | |
 |---|---|
 | ![Running version on track](images/render_running.jpg) | ![Bent for a curve](images/render_curve.jpg) |
