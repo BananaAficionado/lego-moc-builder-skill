@@ -6,7 +6,7 @@ https://github.com/user-attachments/assets/ea66f8a2-ea13-479a-a747-8bc4c1fda583
 
 *The 1,688-piece display version building itself, step by step. Video not showing? See the [GIF](images/assembly.gif) or the [MP4](images/assembly.mp4).*
 
-The example is a Melbourne G Class tram, rebuilt from photos in two versions: one that runs on LEGO train track (1,620 pieces) and one for the shelf with a full interior (1,688 pieces). Every file is in [`example/`](example).
+The example is a Melbourne G Class tram, rebuilt from photos in two versions: one that runs on LEGO train track (1,652 pieces) and one for the shelf with a full interior (1,688 pieces). Every file is in [`example/`](example).
 
 ## What it does
 
@@ -36,12 +36,12 @@ Then ask in your own words:
 
 ## Instructions it made
 
-Six pages from the 97-page book for the running version.
+Six pages from the 98-page book for the running version.
 
 | | |
 |---|---|
 | ![Cover page](images/instructions_1_cover.png) | ![Steps 4 and 5, the first bricks on the base](images/instructions_2_early_steps.png) |
-| ![Side build for a bogie](images/instructions_3_bogie.png) | ![Steps 37 and 38, the cab front and roof](images/instructions_4_cab_and_roof.png) |
+| ![Side build for a bogie](images/instructions_3_bogie.png) | ![Steps 41 and 42, the joint column and roof](images/instructions_4_joint_and_roof.png) |
 | ![Joining the three sections](images/instructions_5_joining_the_sections.png) | ![Parts list page](images/instructions_6_parts_list.png) |
 
 Full books: [running version](example/instructions/Tram_Running_instructions.pdf), [display version](example/instructions/Tram_Display_with_Interior_instructions.pdf).
@@ -61,14 +61,14 @@ These pictures are 3D renders of the brick model. No image generator was used.
 
 ## Parts and price
 
-![Price estimate: 1,620 pieces, about A$293](images/price_estimate.png)
+![Price estimate: 1,652 pieces, about A$296](images/price_estimate.png)
 
 | | Pieces | Part and colour pairs | BrickLink | LEGO Pick a Brick |
 |---|--:|--:|--:|--:|
-| Running | 1,620 | 190 | A$293.41 | A$321.44, 56 pieces not sold there |
+| Running | 1,652 | 191 | A$296.23 | A$329.50, 56 pieces not sold there |
 | Display | 1,688 | 187 | A$272.13 | A$302.19, 58 pieces not sold there |
 
-The 15 lines that cost most in the running version (A$166.91 of A$293.41):
+The 15 lines that cost most in the running version (A$167.43 of A$296.23):
 
 | Part | Description | Colour | Qty | Each A$ | Total A$ |
 |---|---|---|--:|--:|--:|
@@ -83,12 +83,12 @@ The 15 lines that cost most in the running version (A$166.91 of A$293.41):
 | `3024` | Plate 1 x 1 | Black | 86 | 0.07 | 6.02 |
 | `4041` | Panel 4 x 4 x 3 Quarter Cylinder | Trans-Black | 2 | 2.65 | 5.30 |
 | `99207` | Bracket 1 x 2 - 2 x 2 Inverted | White | 44 | 0.12 | 5.28 |
-| `3069b` | Tile 1 x 2 with Groove | Dark Bluish Gray | 29 | 0.13 | 3.77 |
+| `3069b` | Tile 1 x 2 with Groove | Dark Bluish Gray | 33 | 0.13 | 4.29 |
 | `3024` | Plate 1 x 1 | Trans-Brown | 36 | 0.10 | 3.60 |
 | `11477` | Slope Curved 2 x 1 No Studs | Bright Green | 12 | 0.27 | 3.24 |
 | `60581` | Panel 1 x 4 x 3 | Trans-Brown | 12 | 0.26 | 3.12 |
 
-Prices are from 30 December 2026 and leave out postage and track. 872 of the 1,620 pieces use prices seen in BrickLink listings; most others are estimated from similar parts, so expect the real total to move. All 190 lines are in [`Tram_Running_prices.csv`](example/parts/Tram_Running_prices.csv). To order from LEGO, upload [`Tram_Running_LEGO_order.csv`](example/parts/Tram_Running_LEGO_order.csv) to Pick a Brick.
+Prices are from 30 December 2026 and leave out postage and track. 890 of the 1,652 pieces use prices seen in BrickLink listings; most others are estimated from similar parts, so expect the real total to move. All 191 lines are in [`Tram_Running_prices.csv`](example/parts/Tram_Running_prices.csv). To order from LEGO, upload [`Tram_Running_LEGO_order.csv`](example/parts/Tram_Running_LEGO_order.csv) to Pick a Brick.
 
 ## How it works
 
@@ -106,6 +106,7 @@ Prices are from 30 December 2026 and leave out postage and track. 872 of the 1,6
 
 - Nobody has built the tram with real bricks yet. Build one end section before ordering everything.
 - It passed the skill's own checks and loaded with every part in a second program (three.js). It has not been opened in BrickLink Studio.
+- The running version bends 24° at each joint, just enough for the tightest standard LEGO curve (R40). It touches at about 24.5°, so try one joint on real track first.
 - Each curved corner of the front bumper is held by one stud.
 - Two black cut tiles on the cab roof rest on their cut corner and probably won't grip.
 - Hidden supports can't be seen in photos, so they are new designs.
